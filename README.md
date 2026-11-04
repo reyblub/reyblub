@@ -1,28 +1,61 @@
-#### Hi 👋, I'm M. Rayhan Nursyamsi. 
-##### Saya Mahasiswa Teknik Informatika.
+<div align="center">
 
-💻Saat ini saya sedang belajar pemrograman mobile:
+# M. Rayhan Nursyamsi
 
-| No  | Minggu ke  | Praktikum ke  | Topik  | Laporan | Repository |
-| ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | 
-|  1 | 01  | 01  | Pengenalan Mobile Programming dan Setup Lingkungan  | [Modul 01](https://docs.google.com/document/d/1aVRJTNYvTpJY1oBlYQX1pxzbSQFfJ98n/edit?usp=sharing&ouid=104944616880503288967&rtpof=true&sd=true "Modul 01") | [Source Code](https://github.com/dickadty/modul1-mobile "Repository") |
-|  2 | 01  | 01  | Widget Row dan Column | [Modul 02](https://docs.google.com/document/d/1bAyuU6jrKHtkA4Xj5qt7JtetDfKI22JQ/edit?usp=sharing&ouid=104944616880503288967&rtpof=true&sd=true "Modul 02")| [Source Code](https://github.com/dickadty/modul2-mobile "Repository") |
-|  3 | 02  | 02  | Pengaturan Layout Row dan Column di Flutter  | [Modul 03](https://docs.google.com/document/d/1xG5zvKOgwrAXow-jxBnv22rApHQjhqTO/edit?usp=sharing&ouid=104944616880503288967&rtpof=true&sd=true "Modul 03")| [Source Code](https://github.com/dickadty/modul3-mobile "Repository") |
-|  4 | 02  | 02  | Widget Flexible dan Expanded  | [Modul 04](https://docs.google.com/document/d/11raVMCJFUIHBD0Df23qXv1r68YZ6I8C1/edit?usp=sharing&ouid=104944616880503288967&rtpof=true&sd=true "Modul 04")| [Source Code](https://github.com/dickadty/modul4-mobile "Repository") |
-|  5 | 0  | 0  | Kosong | [Modul 0](https://docs.google.com/document/d/11raVMCJFUIHBD0Df23qXv1r68YZ6I8C1/edit?usp=sharing&ouid=104944616880503288967&rtpof=true&sd=true "Modul 04")| [Source Code](https://github.com/dickadty/modul1-mobile "Repository") |
-|  6 | 0  | 0  | Kosong | [Modul 0](https://docs.google.com/document/d/11raVMCJFUIHBD0Df23qXv1r68YZ6I8C1/edit?usp=sharing&ouid=104944616880503288967&rtpof=true&sd=true "Modul 04")| [Source Code](https://github.com/dickadty/modul1-mobile "Repository") |
+**Mahasiswa Teknik Informatika**
 
-<!--
-**reyblub/reyblub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Belajar membangun aplikasi mobile, satu praktikum demi satu praktikum.
 
-Here are some ideas to get you started:
+![Mobile Development](https://img.shields.io/badge/Mobile_Development-0F172A?style=for-the-badge&logo=android&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### Tentang Saya
+
+Saya mahasiswa Teknik Informatika yang sedang mempelajari pengembangan
+aplikasi mobile menggunakan **Flutter** dan **Dart**.
+
+Profil ini menjadi tempat dokumentasi perjalanan belajar saya,
+mulai dari pengenalan lingkungan pengembangan, latihan penggunaan widget,
+hingga penerapan materi dalam praktikum.
+
+### Fokus Belajar
+
+- Memahami dasar pemrograman mobile dengan Flutter dan Dart.
+- Menyusun antarmuka aplikasi menggunakan widget dan layout.
+- Mendokumentasikan hasil praktikum melalui laporan dan source code.
+
+---
+
+### Praktikum Pemrograman Mobile
+
+Setiap pertemuan praktikum mencakup **dua modul**.
+Laporan dan repository akan ditambahkan secara bertahap.
+
+| Modul | Minggu | Praktikum | Topik | Laporan | Repository |
+| :---: | :---: | :---: | :--- | :---: | :---: |
+| **01** | 01 | 01 | Pengenalan Mobile Programming dan Setup Lingkungan | — | — |
+| **02** | 01 | 01 | Widget Row dan Column | — | — |
+| **03** | 02 | 02 | Pengaturan Layout Row dan Column di Flutter | — | — |
+| **04** | 02 | 02 | Widget Flexible dan Expanded | — | — |
+| **05** | 03 | 03 | Menunggu topik modul | — | — |
+| **06** | 03 | 03 | Menunggu topik modul | — | — |
+| **07** | 04 | 04 | Menunggu topik modul | — | — |
+| **08** | 04 | 04 | Menunggu topik modul | — | — |
+
+> **Keterangan:** Tanda — berarti tautan belum ditambahkan.
+
+---
+
+### Dokumentasi Pembelajaran
+
+Setiap modul akan dilengkapi dengan:
+
+- **Laporan praktikum** — dokumentasi pengerjaan dan hasil pembelajaran.
+- **Repository** — source code implementasi materi praktikum.
+
+</div>
