@@ -33,29 +33,48 @@ hingga penerapan materi dalam praktikum.
 
 ### Praktikum Pemrograman Mobile
 
-Setiap pertemuan praktikum mencakup **dua modul**.
-Laporan dan repository akan ditambahkan secara bertahap.
+Materi dan laporan praktikum disusun berdasarkan nomor modul.
+Laporan modul **01–08** digabung per dua modul, sedangkan modul **09–13**
+memiliki laporan masing-masing.
 
-| Modul | Minggu | Praktikum | Topik | Laporan | Repository |
-| :---: | :---: | :---: | :--- | :---: | :---: |
-| **01** | 01 | 01 | Pengenalan Mobile Programming dan Setup Lingkungan | — | — |
-| **02** | 01 | 01 | Widget Row dan Column | — | — |
-| **03** | 02 | 02 | Pengaturan Layout Row dan Column di Flutter | — | — |
-| **04** | 02 | 02 | Widget Flexible dan Expanded | — | — |
-| **05** | 03 | 03 | Menunggu topik modul | — | — |
-| **06** | 03 | 03 | Menunggu topik modul | — | — |
-| **07** | 04 | 04 | Menunggu topik modul | — | — |
-| **08** | 04 | 04 | Menunggu topik modul | — | — |
+| Modul | Topik | Materi | Laporan | Repository |
+| :---: | :--- | :---: | :---: | :---: |
+| **01** | Pengenalan Mobile Programming dan Setup Lingkungan | [Modul 01](https://drive.google.com/file/d/15eKsz1YLDYwxaruoVf5yn9--tG8Ix6Yw/view?usp=sharing) | [Laporan 01–02](https://drive.google.com/file/d/1BUddAY_jvvrR53CA-fhUB8CywT5irrFh/view?usp=sharing) | Menyusul |
+| **02** | Widget Row dan Column | [Modul 02](https://drive.google.com/file/d/1qj1SWlvO6rzOM7zPGvF82cA3OwsbPJkr/view?usp=sharing) | [Laporan 01–02](https://drive.google.com/file/d/1BUddAY_jvvrR53CA-fhUB8CywT5irrFh/view?usp=sharing) | Menyusul |
+| **03** | Pengaturan Layout Row dan Column di Flutter | [Modul 03](https://drive.google.com/file/d/1kHv7sIgXIt_1es-fKkV9W0y3trVFuHA2/view?usp=sharing) | [Laporan 03–04](https://drive.google.com/file/d/1sCrWfggbfS5-FmsiVMYHTz1ts4rFPzKm/view?usp=sharing) | Menyusul |
+| **04** | Widget Flexible dan Expanded | [Modul 04](https://drive.google.com/file/d/1LyCZSpyCmFVKxkeDOe7dnfRvwEpgG3dr/view?usp=sharing) | [Laporan 03–04](https://drive.google.com/file/d/1sCrWfggbfS5-FmsiVMYHTz1ts4rFPzKm/view?usp=sharing) | Menyusul |
+| **05** | Widget SizedBox, Spacer, dan Card | [Modul 05](https://drive.google.com/file/d/1iGZtny8ThQfn_iIR8d2a7oWRh__LtyX9/view?usp=sharing) | [Laporan 05–06](https://drive.google.com/file/d/1S1sVJI4Zcr51taBmBT4O26hXlapB1Cn-/view?usp=sharing) | Menyusul |
+| **06** | Widget GridView, ListView, GridView.builder, dan ListView.builder | [Modul 06](https://drive.google.com/file/d/1mKDI28m8RX50x4Hpe9KqYBlp4-nyxZbV/view?usp=sharing) | [Laporan 05–06](https://drive.google.com/file/d/1S1sVJI4Zcr51taBmBT4O26hXlapB1Cn-/view?usp=sharing) | Menyusul |
+| **07** | Navigasi Antar Halaman Menggunakan MaterialPageRoute dan Named Route | [Modul 07](https://drive.google.com/file/d/1_4D5b1wvReO7B24VczbpZLJCm5yBCAgg/view?usp=sharing) | [Laporan 07–08](https://drive.google.com/file/d/1_CNVRQEgo9vDfZaU3vrtgr4Wd91C3U5Z/view?usp=sharing) | Menyusul |
+| **08** | Navigasi Antar Halaman dengan Mengirimkan Argumen Menggunakan Named Route | [Modul 08](https://drive.google.com/file/d/1KOT5KivuMtOOfedjoNAai9A-tBpHpYDr/view?usp=sharing) | [Laporan 07–08](https://drive.google.com/file/d/1_CNVRQEgo9vDfZaU3vrtgr4Wd91C3U5Z/view?usp=sharing) | Menyusul |
+| **09** | StatefulWidget | [Modul 09](https://drive.google.com/file/d/1_zUUouM6SeY9e0iyX-uH_49F2rNV2VZz/view?usp=sharing) | [Laporan 09](https://drive.google.com/file/d/1H2UXqzHk_qh3FcuKVJj0rz1f3VhG9mO6/view?usp=sharing) | Menyusul |
+| **10** | Desain GUI, Navigasi, dan Integrasi API dengan JSON Serialization di Flutter | [Modul 10](https://drive.google.com/file/d/14xEdbamHb24C_lKHzV71Xhd3PHDYriio/view?usp=sharing) | [Laporan 10](https://drive.google.com/file/d/1-6OkR4BCSGc1H_a1ssdy3YBJXD9b8hde/view?usp=sharing) | Menyusul |
+| **11** | Manajemen State dengan GetX | [Modul 11](https://drive.google.com/file/d/1mVL8_BthPC5TwbkYuTbGmovxkZKhO6j8/view?usp=sharing) | [Laporan 11](https://drive.google.com/file/d/1rS1YeLifsFaKhW6EwV-eB9oz2egxVWZ6/view?usp=sharing) | Menyusul |
+| **12** | Akses Lokasi dengan GPS di Flutter | [Modul 12](https://drive.google.com/file/d/1eDv2sulcE_9AvEGPza3SAhQrOSPHgBQI/view?usp=sharing) | [Laporan 12](https://drive.google.com/file/d/1KTO_u4f_MiaHhOTQy3E-wyTyG5Yfqqd8/view?usp=sharing) | Menyusul |
+| **13** | Operasi CRUD (Create, Read, Update, Delete) di Flutter dengan REST API | [Modul 13](https://drive.google.com/file/d/1PcIOc29KdqY0IWZ3q2_IN0eg77cnVhna/view?usp=sharing) | [Laporan 13](https://drive.google.com/file/d/17SJGoSuTsQmfNlqgNes6UtmOJTSMA-7C/view?usp=sharing) | Menyusul |
 
-> **Keterangan:** Tanda — berarti tautan belum ditambahkan.
+> **Keterangan:** Tautan repository menyusul. Laporan yang mencakup dua modul ditautkan pada kedua baris modul terkait.
+
+---
+
+### Ujian Tengah Semester
+
+**GymLog — Aplikasi Katalog Latihan**
+
+Proyek UTS menggunakan Flutter dan Dart untuk membangun aplikasi katalog
+latihan dengan navigasi antarhalaman dan data JSON lokal.
+
+| Proyek | Soal | Laporan | Repository |
+| :--- | :---: | :---: | :---: |
+| **GymLog** | [Soal UTS](https://drive.google.com/file/d/1O46yLesyFTEMQpFMlzaGr4LncaKogqgt/view?usp=sharing) | [Laporan UTS](https://drive.google.com/file/d/1If_GOM6kV_dfZSvwc3bzkJZIBtlqJdGt/view?usp=sharing) | [Repository](https://github.com/reyblub/gym_log_praktikum_mobile) |
 
 ---
 
 ### Dokumentasi Pembelajaran
 
-Setiap modul akan dilengkapi dengan:
+Dokumentasi pembelajaran mencakup:
 
+- **Materi modul** — panduan, langkah kerja, dan tugas praktikum.
 - **Laporan praktikum** — dokumentasi pengerjaan dan hasil pembelajaran.
-- **Repository** — source code implementasi materi praktikum.
+- **Repository** — source code implementasi materi praktikum; tautan akan ditambahkan secara bertahap.
 
-</div>
